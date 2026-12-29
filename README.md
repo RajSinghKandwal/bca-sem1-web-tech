@@ -1,4 +1,4 @@
-# BCA Semester 1 — Web Technologies Lab (ICT-175 / BCA 175)
+# BCA Semester 1 — Web Technologies Lab (BCA 175)
 All 28 practicals (23 Core + 5 Application Based) as per the GGSIPU 2025-26+ syllabus.
 
 ## How to Run
