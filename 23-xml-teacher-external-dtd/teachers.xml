@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="teacher.css"?>
+<!DOCTYPE teachers SYSTEM "teacher.dtd">
+<teachers>
+  <teacher><name>Dr. A. Sharma</name><department>Computer Science</department><subject>DBMS</subject></teacher>
+  <teacher><name>Prof. N. Verma</name><department>Computer Science</department><subject>Web Technologies</subject></teacher>
+</teachers>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>P28 - Questionnaire</title></head>
+<body style="font-family: Arial, sans-serif; max-width: 520px; margin: 24px auto;">
+  <h1>Student Feedback Questionnaire</h1>
+  <form onsubmit="event.preventDefault(); document.getElementById('done').innerText='Responses recorded.';">
+    <p>1. Preferred lab format?</p>
+    <label><input type="radio" name="q1"> Hands-on coding</label>
+    <label><input type="radio" name="q1"> Guided walkthrough</label>
+    <p>2. Topics covered?</p>
+    <label><input type="checkbox"> HTML</label>
+    <label><input type="checkbox"> CSS</label>
+    <label><input type="checkbox"> JS</label>
+    <p>3. Comments:</p>
+    <textarea rows="3" cols="45"></textarea><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="done"></p>
+</body>
+</html>

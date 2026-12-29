@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="bookstore.css"?>
+<!DOCTYPE bookstore [
+  <!ELEMENT bookstore (book+)>
+  <!ELEMENT book (title, author, price)>
+  <!ELEMENT title (#PCDATA)>
+  <!ELEMENT author (#PCDATA)>
+  <!ELEMENT price (#PCDATA)>
+]>
+<bookstore>
+  <book><title>Let Us C</title><author>Yashavant Kanetkar</author><price>350</price></book>
+  <book><title>HTML &amp; CSS</title><author>Jon Duckett</author><price>699</price></book>
+</bookstore>

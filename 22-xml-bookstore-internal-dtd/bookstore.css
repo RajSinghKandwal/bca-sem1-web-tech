@@ -1,0 +1,4 @@
+bookstore { display: block; font-family: Arial, sans-serif; padding: 20px; }
+book { display: block; border: 1px solid #333; padding: 10px; margin-bottom: 10px; }
+title { display: block; font-weight: bold; font-size: 18px; }
+author, price { display: block; color: #374151; }

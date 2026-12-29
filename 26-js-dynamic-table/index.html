@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>P26 - Dynamic Table</title></head>
+<body style="font-family: Arial, sans-serif; padding: 24px;">
+  Rows: <input id="r" type="number" min="1" value="3">
+  Cols: <input id="c" type="number" min="1" value="3">
+  <button onclick="makeTable()">Generate</button><br><br>
+  <div id="wrap"></div>
+  <script>
+    function makeTable() {
+      const r = parseInt(document.getElementById("r").value, 10) || 1;
+      const c = parseInt(document.getElementById("c").value, 10) || 1;
+      let html = "<table border='1' cellpadding='6'>";
+      for (let i = 0; i < r; i++) {
+        html += "<tr>";
+        for (let j = 0; j < c; j++) html += `<td>Row-${i} Column-${j}</td>`;
+        html += "</tr>";
+      }
+      html += "</table>";
+      document.getElementById("wrap").innerHTML = html;
+    }
+  </script>
+</body>
+</html>

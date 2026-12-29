@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>P21 - Date, Math, String</title></head>
+<body style="font-family: Arial, sans-serif; padding: 24px;">
+  <pre id="out"></pre>
+  <script>
+    const d = new Date();
+    const s = "  BCA Web Tech  ";
+    const lines = [
+      "Date: " + d.toDateString(),
+      "Math.sqrt(144): " + Math.sqrt(144),
+      "Math.max(3, 9, 1): " + Math.max(3, 9, 1),
+      "String trim+upper: '" + s.trim().toUpperCase() + "'",
+      "String includes 'Web': " + s.includes("Web")
+    ];
+    document.getElementById("out").innerText = lines.join("\n");
+  </script>
+</body>
+</html>

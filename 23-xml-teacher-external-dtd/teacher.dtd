@@ -1,0 +1,5 @@
+<!ELEMENT teachers (teacher+)>
+<!ELEMENT teacher (name, department, subject)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT department (#PCDATA)>
+<!ELEMENT subject (#PCDATA)>
